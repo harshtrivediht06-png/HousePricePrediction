@@ -12,3 +12,4 @@ def build_model(n_estimators=100, max_depth=12, random_state=42):
         n_jobs=-1
     )
     return model
+# Added model hyperparameter configurations
