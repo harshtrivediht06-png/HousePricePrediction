@@ -25,3 +25,4 @@ def load_and_preprocess_data(filepath, target_col="MedHouseVal", test_size=0.2, 
     X_test_scaled = scaler.transform(X_test)
     
     return X_train_scaled, X_test_scaled, y_train, y_test, scaler
+# Added scaling features logic
